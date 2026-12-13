@@ -1,0 +1,8 @@
+{
+  "name": "Morom — Always-On AI Care Companion",
+  "description": "An always-on AI companion in Assamese and English that proactively checks on your wellbeing, hydration, meals, and rest until you choose to pause it.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
